@@ -693,6 +693,7 @@ footer p {
         font-size: 19px;
     }
 
+}
 
 /* =========================================================
    REPRODUCTOR MUSICAL
@@ -774,4 +775,40 @@ footer p {
 .audio-proximamente p {
     color: #e5e7eb;
     font-size: 14px;
+}
+
+
+/* =========================================================
+   BIBLIOTECA DE ENSEÑANZAS
+========================================================= */
+.panel-ensenanza {
+    max-width: 900px;
+    padding: 32px;
+    background: #fff;
+    border-left: 5px solid #f4c95d;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+.panel-ensenanza h2 {
+    color: #172033;
+    margin-bottom: 16px;
+}
+.panel-ensenanza p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 12px 0;
+}
+.biblioteca-ensenanzas .tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.biblioteca-ensenanzas .tarjeta a {
+    margin-top: auto;
+    padding-top: 18px;
+}
+@media (max-width: 600px) {
+    .panel-ensenanza { padding: 24px 18px; }
+    .panel-ensenanza h2 { font-size: 27px; }
 }
