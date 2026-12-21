@@ -906,3 +906,44 @@ footer p {
     .programas-audio-grid { grid-template-columns: 1fr; }
     .programa-audio { padding: 22px 18px; }
 }
+
+/* PROGRAMACIÓN SUGERIDA DE CONTENIDOS */
+.programacion-voz-cielo {
+    max-width: 1100px;
+    margin: 55px auto 35px;
+}
+.programacion-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.franja-programacion {
+    padding: 25px 22px;
+    background: #172033;
+    color: #fff;
+    border-radius: 16px;
+    border-bottom: 4px solid #f4c95d;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
+.franja-programacion > span {
+    display: block;
+    color: #f4c95d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.franja-programacion h3 {
+    color: #fff;
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+.franja-programacion p {
+    color: #e5e7eb;
+    line-height: 1.65;
+}
+@media (max-width: 760px) {
+    .programacion-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
