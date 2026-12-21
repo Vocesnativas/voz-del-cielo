@@ -746,3 +746,32 @@ footer p {
         font-size: 21px;
     }
 }
+
+
+/* AVISO DE CONTENIDO MUSICAL EN PREPARACIÓN */
+.audio-proximamente {
+    margin: 22px auto 12px;
+    padding: 22px;
+    max-width: 620px;
+    border: 1px dashed #f4c95d;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+.audio-proximamente span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.audio-proximamente strong {
+    display: block;
+    color: #f4c95d;
+    margin-bottom: 6px;
+}
+
+.audio-proximamente p {
+    color: #e5e7eb;
+    font-size: 14px;
+}
