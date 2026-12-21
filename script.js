@@ -126,4 +126,44 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
+
+    /* ESTUDIO BÍBLICO INTERACTIVO */
+    const contenidosEstudio = {
+        personajes: {
+            titulo: "👥 Personajes bíblicos: David",
+            descripcion: "David fue pastor, músico y rey de Israel. Su historia muestra valor, confianza en Dios y también la importancia de reconocer los errores.",
+            lectura: "Lectura sugerida: 1 Samuel 17. Observa cómo David afrontó un desafío que parecía más grande que sus fuerzas.",
+            pregunta: "Para reflexionar: ¿Qué cualidad de David puedes practicar cuando enfrentas una dificultad?"
+        },
+        temas: {
+            titulo: "🔎 Tema bíblico: la esperanza",
+            descripcion: "La esperanza cristiana invita a mirar el futuro con confianza, sin negar las dificultades y buscando apoyo, sabiduría y fortaleza.",
+            lectura: "Lectura sugerida: Romanos 12:12. Piensa en la relación entre esperanza, paciencia y oración.",
+            pregunta: "Para reflexionar: ¿Qué te ayuda a conservar la esperanza en un momento complicado?"
+        },
+        libros: {
+            titulo: "📜 Libros de la Biblia: Salmos",
+            descripcion: "El libro de los Salmos reúne oraciones, cantos y poemas que expresan gratitud, alegría, preguntas y confianza en Dios.",
+            lectura: "Lectura sugerida: Salmo 23. Identifica las imágenes que utiliza el salmista para hablar del cuidado y la guía de Dios.",
+            pregunta: "Para reflexionar: ¿Qué frase del salmo te deja una enseñanza?"
+        },
+        preguntas: {
+            titulo: "💡 Reflexiona y aprende",
+            descripcion: "Comprender un texto bíblico implica leer con atención, reconocer su mensaje y pensar cómo aplicarlo con respeto y responsabilidad.",
+            lectura: "Actividad: lee Mateo 5:9. Escribe con tus propias palabras qué significa trabajar por la paz.",
+            pregunta: "Para reflexionar: ¿Qué acción concreta puede ayudar a resolver un desacuerdo sin lastimar a nadie?"
+        }
+    };
+
+    document.querySelectorAll("[data-estudio]").forEach(function (enlace) {
+        enlace.addEventListener("click", function () {
+            const contenido = contenidosEstudio[enlace.dataset.estudio];
+            if (!contenido) return;
+            document.getElementById("estudio-titulo").textContent = contenido.titulo;
+            document.getElementById("estudio-descripcion").textContent = contenido.descripcion;
+            document.getElementById("estudio-lectura").textContent = contenido.lectura;
+            document.getElementById("estudio-pregunta").textContent = contenido.pregunta;
+        });
+    });
+
 });
