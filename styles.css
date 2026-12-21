@@ -812,3 +812,68 @@ footer p {
     .panel-ensenanza { padding: 24px 18px; }
     .panel-ensenanza h2 { font-size: 27px; }
 }
+
+
+/* =========================================================
+   BIBLIOTECA MUSICAL
+========================================================= */
+.biblioteca-musical {
+    margin: 55px auto 65px;
+}
+.biblioteca-musical-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+.musica-categoria {
+    padding: 28px 24px;
+    background: #fff;
+    border-radius: 18px;
+    border-top: 5px solid #f4c95d;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+.musica-categoria > span {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+.musica-categoria h3,
+.musica-legal h3 {
+    color: #172033;
+    margin-bottom: 12px;
+}
+.musica-categoria p,
+.musica-legal p {
+    color: #555;
+    line-height: 1.7;
+}
+.musica-categoria a,
+.musica-legal a {
+    display: inline-block;
+    margin-top: 16px;
+    color: #172033;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.musica-categoria a:hover,
+.musica-legal a:hover {
+    color: #a87912;
+}
+.musica-legal {
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 26px;
+    background: #fff9e9;
+    border-left: 5px solid #f4c95d;
+    border-radius: 14px;
+}
+@media (max-width: 700px) {
+    .biblioteca-musical-grid {
+        grid-template-columns: 1fr;
+    }
+    .musica-legal {
+        padding: 22px 18px;
+    }
+}
