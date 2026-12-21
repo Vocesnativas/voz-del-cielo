@@ -877,3 +877,32 @@ footer p {
         padding: 22px 18px;
     }
 }
+
+
+/* PROGRAMAS DE AUDIO ORIGINALES */
+.programas-audio { margin: 65px auto 30px; }
+.programas-audio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+.programa-audio {
+    padding: 26px;
+    background: #fff;
+    border-radius: 18px;
+    border-top: 5px solid #f4c95d;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+.programa-audio > span {
+    display: block;
+    font-size: 36px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+.programa-audio h3 { color: #172033; text-align: center; margin-bottom: 14px; }
+.programa-audio p { color: #555; line-height: 1.7; margin: 10px 0; }
+.programa-audio small { display: block; margin-top: 14px; color: #806019; font-weight: bold; }
+@media (max-width: 700px) {
+    .programas-audio-grid { grid-template-columns: 1fr; }
+    .programa-audio { padding: 22px 18px; }
+}
