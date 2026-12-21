@@ -166,4 +166,25 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
+
+    /* BIBLIOTECA INTERACTIVA DE ENSEÑANZAS */
+    const ensenanzas = {
+        amor: { titulo: "❤️ El amor", descripcion: "El amor se expresa con respeto, paciencia, escucha y acciones que buscan el bien de los demás. Amar también implica reconocer la dignidad de cada persona.", lectura: "Lectura bíblica sugerida: 1 Corintios 13:4-7 y Juan 13:34-35.", accion: "Actividad: realiza hoy una acción concreta de bondad y escribe cómo pudo ayudar a otra persona." },
+        perdon: { titulo: "🤝 El perdón", descripcion: "Perdonar puede ayudar a sanar una relación, pero no significa justificar el daño ni permitir que continúe. También es válido establecer límites y pedir ayuda cuando sea necesario.", lectura: "Lectura bíblica sugerida: Efesios 4:31-32 y Mateo 18:21-22.", accion: "Actividad: piensa qué palabras respetuosas podrían ayudar a reparar un desacuerdo." },
+        fe: { titulo: "🌱 La fe", descripcion: "La fe invita a confiar, actuar con esperanza y mantener la búsqueda del bien aun cuando no conocemos todas las respuestas. Se fortalece con la reflexión, la oración y las buenas acciones.", lectura: "Lectura bíblica sugerida: Hebreos 11:1 y Santiago 2:17.", accion: "Actividad: identifica una dificultad y escribe un paso responsable que puedas dar para afrontarla." },
+        paz: { titulo: "🕊️ La paz", descripcion: "Construir paz requiere escuchar, dialogar, respetar las diferencias y buscar soluciones justas. La paz no consiste en guardar silencio ante una injusticia, sino en afrontarla sin violencia.", lectura: "Lectura bíblica sugerida: Mateo 5:9 y Romanos 12:18.", accion: "Actividad: propón una manera de resolver un desacuerdo mediante el diálogo y el respeto." },
+        familia: { titulo: "🏡 La familia", descripcion: "La convivencia familiar se fortalece cuando sus integrantes se escuchan, colaboran, expresan afecto y acuerdan responsabilidades. Cada persona merece respeto y protección.", lectura: "Lectura bíblica sugerida: Colosenses 3:12-14 y Efesios 6:1-4.", accion: "Actividad: acuerden una tarea compartida o un momento para conversar sin distracciones." },
+        valores: { titulo: "✨ Los valores", descripcion: "La honestidad, la responsabilidad, la solidaridad y el servicio se demuestran en decisiones diarias: decir la verdad, cumplir compromisos y ayudar sin humillar.", lectura: "Lectura bíblica sugerida: Miqueas 6:8 y Gálatas 5:22-23.", accion: "Actividad: escoge uno de estos valores y escribe cómo lo pondrás en práctica esta semana." }
+    };
+
+    document.querySelectorAll("[data-ensenanza]").forEach(function (enlace) {
+        enlace.addEventListener("click", function () {
+            const tema = ensenanzas[enlace.dataset.ensenanza];
+            if (!tema) return;
+            document.getElementById("ensenanza-titulo").textContent = tema.titulo;
+            document.getElementById("ensenanza-descripcion").textContent = tema.descripcion;
+            document.getElementById("ensenanza-lectura").textContent = tema.lectura;
+            document.getElementById("ensenanza-accion").textContent = tema.accion;
+        });
+    });
 });
